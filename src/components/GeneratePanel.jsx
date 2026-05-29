@@ -2,11 +2,11 @@ import { useState } from "react";
 
 const CARD_COUNTS = [5, 10, 20, 30];
 const CARD_TYPES = [
-  { value: "concept", label: "Concept Q&A", icon: "💡" },
-  { value: "definition", label: "Definition", icon: "📖" },
-  { value: "truefalse", label: "True / False", icon: "✅" },
-  { value: "fillin", label: "Fill in Blank", icon: "✏️" },
-  { value: "cloze", label: "Cloze Deletion", icon: "🔲" },
+  { value: "concept", label: "Concept Q&A", icon: "Q" },
+  { value: "definition", label: "Definition", icon: "D" },
+  { value: "truefalse", label: "True / False", icon: "TF" },
+  { value: "fillin", label: "Fill in Blank", icon: "_" },
+  { value: "cloze", label: "Cloze Deletion", icon: "[ ]" },
 ];
 
 export default function GeneratePanel({ extractedData, onGenerate, loading }) {
