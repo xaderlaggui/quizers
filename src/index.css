@@ -24,7 +24,7 @@
 }
 
 @font-face {
-  font-family: "Inter";
+  font-family: "Space Grotesk";
   font-style: normal;
   font-weight: 300 900;
   font-display: swap;
@@ -38,7 +38,7 @@
 }
 
 body {
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-family: "Space Grotesk", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   background: var(--color-bg);
   color: var(--color-text);
   min-height: 100vh;
@@ -100,7 +100,7 @@ body {
   gap: 0.5rem;
   padding: 0.5rem 1rem;
   border: none;
-  border-radius: 8px;
+  border-radius: 0;
   background: transparent;
   color: var(--color-text-muted);
   font-size: 0.875rem;
@@ -125,7 +125,7 @@ body {
   font-size: 0.7rem;
   font-weight: 700;
   padding: 0.1rem 0.45rem;
-  border-radius: 99px;
+  border-radius: 0;
   min-width: 18px;
   text-align: center;
 }
@@ -169,7 +169,7 @@ body {
 .upload-zone {
   position: relative;
   border: 2px dashed var(--color-border);
-  border-radius: 16px;
+  border-radius: 0;
   padding: 3rem 2rem;
   text-align: center;
   cursor: pointer;
@@ -242,14 +242,14 @@ body {
   max-width: 300px;
   height: 6px;
   background: var(--color-bg-input);
-  border-radius: 99px;
+  border-radius: 0;
   overflow: hidden;
 }
 
 .progress-bar-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--color-primary), var(--color-accent));
-  border-radius: 99px;
+  background: var(--color-primary);
+  border-radius: 0;
   transition: width 0.3s;
 }
 
@@ -259,7 +259,7 @@ body {
   gap: 0.5rem;
   padding: 0.6rem 1rem;
   background: var(--color-bg-card);
-  border-radius: 10px;
+  border-radius: 0;
   font-size: 0.85rem;
   color: var(--color-text-muted);
 }
@@ -307,7 +307,7 @@ body {
   padding: 0.5rem 0.75rem;
   background: var(--color-bg-input);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 0;
   color: var(--color-text);
   font-size: 0.9rem;
   outline: none;
@@ -325,7 +325,7 @@ body {
   padding: 0.75rem 1rem;
   background: rgba(248, 113, 113, 0.1);
   border: 1px solid rgba(248, 113, 113, 0.2);
-  border-radius: 10px;
+  border-radius: 0;
   color: var(--color-danger);
   font-size: 0.85rem;
 }
@@ -337,7 +337,7 @@ body {
   padding: 0.75rem 1rem;
   background: rgba(248, 113, 113, 0.1);
   border: 1px solid rgba(248, 113, 113, 0.2);
-  border-radius: 10px;
+  border-radius: 0;
   color: var(--color-danger);
   font-size: 0.85rem;
 }
@@ -347,7 +347,7 @@ body {
 .generate-panel {
   background: var(--color-bg-raised);
   border: 1px solid var(--color-border);
-  border-radius: 16px;
+  border-radius: 0;
   padding: 1.5rem;
   display: flex;
   flex-direction: column;
@@ -368,7 +368,7 @@ body {
   gap: 0.4rem;
   padding: 0.35rem 0.75rem;
   background: var(--color-bg-card);
-  border-radius: 8px;
+  border-radius: 0;
   font-size: 0.85rem;
   color: var(--color-text-muted);
 }
@@ -415,7 +415,7 @@ body {
   padding: 0.5rem;
   background: var(--color-bg-input);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 0;
   color: var(--color-text-muted);
   font-size: 0.9rem;
   font-weight: 600;
@@ -447,7 +447,7 @@ body {
   padding: 0.6rem 0.75rem;
   background: var(--color-bg-input);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 0;
   color: var(--color-text-muted);
   font-size: 0.85rem;
   cursor: pointer;
@@ -475,20 +475,20 @@ body {
   justify-content: center;
   gap: 0.6rem;
   padding: 0.85rem 1.5rem;
-  background: linear-gradient(135deg, var(--color-primary), #7c3aed);
+  background: var(--color-primary);
   border: none;
-  border-radius: 12px;
+  border-radius: 0;
   color: #fff;
   font-size: 1rem;
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s;
-  box-shadow: 0 4px 24px var(--color-primary-glow);
+  box-shadow: 4px 4px 0 var(--color-text);
 }
 
 .generate-btn:hover:not(:disabled) {
   transform: translateY(-1px);
-  box-shadow: 0 6px 32px var(--color-primary-glow);
+  box-shadow: 4px 4px 0 var(--color-text);
 }
 
 .generate-btn:disabled {
@@ -545,7 +545,7 @@ body {
   position: absolute;
   inset: 0;
   backface-visibility: hidden;
-  border-radius: 16px;
+  border-radius: 0;
   padding: 1.25rem;
   display: flex;
   flex-direction: column;
@@ -553,12 +553,12 @@ body {
 }
 
 .flashcard-front {
-  background: linear-gradient(145deg, var(--color-bg-card), var(--color-bg-raised));
+  background: var(--color-primary);
   border: 1px solid var(--color-border);
 }
 
 .flashcard-back {
-  background: linear-gradient(145deg, #1a1d2e, #1e2230);
+  background: var(--color-primary);
   border: 1px solid var(--color-border);
   transform: rotateY(180deg);
 }
@@ -576,7 +576,7 @@ body {
   color: var(--color-accent);
   background: rgba(167, 139, 250, 0.12);
   padding: 0.2rem 0.6rem;
-  border-radius: 6px;
+  border-radius: 0;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -585,7 +585,7 @@ body {
   font-size: 0.65rem;
   font-weight: 700;
   padding: 0.15rem 0.5rem;
-  border-radius: 6px;
+  border-radius: 0;
   text-transform: uppercase;
   letter-spacing: 0.04em;
 }
@@ -622,7 +622,7 @@ body {
 .hint-btn {
   background: rgba(99, 102, 241, 0.08);
   border: 1px solid rgba(99, 102, 241, 0.15);
-  border-radius: 8px;
+  border-radius: 0;
   padding: 0.4rem 0.75rem;
   color: var(--color-primary-hover);
   font-size: 0.75rem;
@@ -662,7 +662,7 @@ body {
   width: 30px;
   height: 30px;
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 0;
   background: var(--color-bg-card);
   color: var(--color-text-dim);
   cursor: pointer;
@@ -685,7 +685,7 @@ body {
 .flashcard-edit {
   background: var(--color-bg-card);
   border: 1px solid var(--color-border);
-  border-radius: 16px;
+  border-radius: 0;
   padding: 1.25rem;
   display: flex;
   flex-direction: column;
@@ -710,7 +710,7 @@ body {
   padding: 0.6rem 0.75rem;
   background: var(--color-bg-input);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 0;
   color: var(--color-text);
   font-size: 0.9rem;
   font-family: inherit;
@@ -733,7 +733,7 @@ body {
   padding: 0.45rem 1rem;
   background: var(--color-primary);
   border: none;
-  border-radius: 8px;
+  border-radius: 0;
   color: #fff;
   font-size: 0.85rem;
   font-weight: 600;
@@ -749,7 +749,7 @@ body {
   padding: 0.45rem 1rem;
   background: transparent;
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 0;
   color: var(--color-text-muted);
   font-size: 0.85rem;
   cursor: pointer;
@@ -783,7 +783,7 @@ body {
   padding: 0.45rem 0.85rem;
   background: var(--color-bg-card);
   border: 1px solid var(--color-border);
-  border-radius: 8px;
+  border-radius: 0;
   color: var(--color-text-muted);
   font-size: 0.85rem;
   cursor: pointer;
@@ -806,7 +806,7 @@ body {
   padding: 0.5rem 0.75rem;
   background: transparent;
   border: 1px solid transparent;
-  border-radius: 8px;
+  border-radius: 0;
   color: var(--color-text);
   font-size: 1.1rem;
   font-weight: 600;
@@ -842,7 +842,7 @@ body {
   padding: 0.5rem 1rem;
   background: var(--color-primary);
   border: none;
-  border-radius: 8px;
+  border-radius: 0;
   color: #fff;
   font-size: 0.85rem;
   font-weight: 600;
@@ -876,7 +876,7 @@ body {
   padding: 0.5rem 1.25rem;
   background: var(--color-primary);
   border: none;
-  border-radius: 8px;
+  border-radius: 0;
   color: #fff;
   font-size: 0.9rem;
   font-weight: 600;
@@ -917,7 +917,7 @@ body {
 .deck-card {
   background: var(--color-bg-raised);
   border: 1px solid var(--color-border);
-  border-radius: 14px;
+  border-radius: 0;
   padding: 1.25rem;
   cursor: pointer;
   transition: all 0.25s;
@@ -952,7 +952,7 @@ body {
   height: 28px;
   background: transparent;
   border: none;
-  border-radius: 6px;
+  border-radius: 0;
   color: var(--color-text-dim);
   cursor: pointer;
   transition: all 0.2s;
@@ -988,7 +988,7 @@ body {
   padding: 0.15rem 0.45rem;
   background: rgba(167, 139, 250, 0.1);
   color: var(--color-accent);
-  border-radius: 4px;
+  border-radius: 0;
   font-weight: 500;
 }
 
