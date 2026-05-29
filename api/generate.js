@@ -1,4 +1,8 @@
 import Groq from "groq-sdk";
+import dotenv from "dotenv";
+
+// Load .env.local explicitly for local dev
+dotenv.config({ path: ".env.local" });
 
 export default async function handler(req, res) {
   if (req.method !== "POST") {
